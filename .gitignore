@@ -1,0 +1,12 @@
+/target/
+/Library/
+/sample-out/
+/BIMCraft-Ready/
+*.exe
+*.part
+*.glb
+*.dxf
+*.zip
+*.log
+item.json
+.env
